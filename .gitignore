@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ایران خاور | سرزمین آزاد شرق</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #e6f0fa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: gold;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #005599;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main {
+      padding: 2rem;
+      line-height: 2;
+    }
+    section {
+      margin-bottom: 3rem;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>جمهوری ایران خاور</h1>
+    <p>سرزمین اتحاد، صلح و فرهنگ‌های رنگارنگ</p>
+  </header>  <nav>
+    <a href="#about">درباره ما</a>
+    <a href="#flag">پرچم و نمادها</a>
+    <a href="#money">واحد پول</a>
+    <a href="#law">قوانین و اصول</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>  <main>
+    <section id="about">
+      <h2>درباره ایران خاور</h2>
+      <p>ایران خاور یک حکومت نمادین و فرهنگی است که با هدف نمایش همبستگی، هویت فرهنگی و خلاقیت، توسط گروهی از دوست‌داران ایران، هنر و آزادی شکل گرفته است.</p>
+    </section><section id="flag">
+  <h2>پرچم و نمادها</h2>
+  <p>پرچم ایران خاور شامل زمینه آبی با سیمرغ طلایی در مرکز است. بالای پرچم، دایره‌هایی رنگارنگ نماد اقوام مختلف بجنورد قرار دارد.</p>
+</section>
+
+<section id="money">
+  <h2>واحد پول</h2>
+  <p>واحد پول رسمی زریک (Z≠/Z) است. سکه‌های دریک برای مبالغ میانه و ریک برای واحدهای خرد استفاده می‌شود.</p>
+</section>
+
+<section id="law">
+  <h2>قوانین و اصول</h2>
+  <p>ایران خاور بر پایه اصول عدالت، آزادی، احترام به اقوام و زبان‌ها، و پیشرفت فرهنگی شکل گرفته است.</p>
+</section>
+
+<section id="contact">
+  <h2>تماس با ما</h2>
+  <p>برای پیوستن به ایران خاور یا دریافت اطلاعات بیشتر، با ایمیل khavar@iran.gov تماس بگیرید.</p>
+</section>
+
+  </main>  <footer>
+    <p>تمام حقوق متعلق به جمهوری ایران خاور © 2025</p>
+  </footer>
+</body>
+</html>
